@@ -22,4 +22,4 @@ This project is distributed under the **CeCILL** free software license.
 To run **SysTox-READY** locally, you need a Python environment with the packages listed in `requirements.txt`.The training content is stored in a CSV file. Users can directly edit this file to modify existing questions, add new ones, update answers, or extend the training with additional modules and translations. This makes SysTox-READY easy to customize without changing the application code.
 
 then run 
-python3 -m streamlit run systox-ready.py
+`python3 -m streamlit run systox-ready.py`
