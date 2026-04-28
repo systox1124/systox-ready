@@ -19,7 +19,7 @@ authors:
     orcid: 0000-0001-7586-6819
     affiliation: 1
 affiliations:
- - name: LUniversité Paris Cité, Inserm, HealthFex, Paris, France.
+ - name: Université Paris Cité, Inserm, HealthFex, Paris, France.
    index: 1
 date: 8 april 2026
 bibliography: paper.bib
