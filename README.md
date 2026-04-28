@@ -16,6 +16,7 @@ This project is distributed under the **CeCILL** free software license.
 ## Overview
 
 **SysTox-READY** is a bilingual training platform designed to prepare students and scientists for the safe, efficient, and responsible use of shared research computing infrastructures. The training covers four core topics: **security**, **FAIR data**, **UNIX command line**, and **digital sobriety**. It is intended for users at different career stages and is available in both **English** and **French**.
+**https://systox-ready.u-paris-sciences.fr**
 
 ## Local usage
 
