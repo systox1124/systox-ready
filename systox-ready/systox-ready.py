@@ -317,22 +317,17 @@ if page == "Home":
         else:
             st.error(get_text(df,'EchecGlobal',language))
  
-if page == "about":
-    st.write("this work result ")
-
 if page =="Contact":
     vide, left, right, vide = st.columns([4,4,3,4])
     with left:
         st.header("Contact us")
-        st.write("Karine Audouze")
-        st.write("Florence Jornod")
+        st.write("Karine Audouze & Florence Jornod")
         st.write("Feel free to send us any comment about this work ! systox[at]parisdescartes[dot]fr")
+        st.write("This work result of the Hackathon 2024 organized by SysTox Team. Thanks to all participants")
     with right: 
         st.markdown(f"""
         <a href="https://systox.u-paris-sciences.fr"> <img src="{get_base64_image('./img/logo_systox.png')}" /></a>
-    """,unsafe_allow_html=True)  
-
-        
+    """,unsafe_allow_html=True)            
             
 with st.container():
     st.markdown(f"""
