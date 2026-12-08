@@ -15,6 +15,7 @@ authors:
     orcid: 0000-0002-2818-6156
     affiliation: 1
   - name: the Systox Team
+    affiliation: 1
   - name: Florence Jornod
     orcid: 0000-0001-7586-6819
     affiliation: 1
